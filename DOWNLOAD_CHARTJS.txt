@@ -1,0 +1,5 @@
+chart.umd.min.js (the Chart.js library) is not included in this download.
+Your VM already has it. To download it again, run this in the project folder:
+
+mkdir -p static
+wget -O static/chart.umd.min.js https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js
